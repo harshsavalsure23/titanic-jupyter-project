@@ -14,77 +14,77 @@ I use Seaborn and Matplotlib to create visualizations and gain insights.
 ## Visualizations
 
 ### 1. Age Distribution by Class
-![violinplot of Age Distribution by Class](images/Age Distribution by Class.png)
+![violinplot of Age Distribution by Class](images/Age_Distribution_by_Class.png)
 
 
 **Insight:** 1st class passengers are older; 3rd class mostly young.
 3rd class has many children, 1st class has higher median age.
 
 ### 2. Age Distribution by Gender
-![kdeplot of Age Distribution by Gender](images/Age Distribution by Gender.png)
+![kdeplot of Age Distribution by Gender](images/Age_Distribution_by_Gender.png)
 
 
 **Insight:** Males dominate most age groups; females slightly more among children.
 Age range for males is broader than females.
 
 ### 3. Age Distribution (Overall)
-![histplot of Age Distribution (Overall)](images/Age Distribution.png)
+![histplot of Age Distribution (Overall)](images/Age_Distribution.png)
 
 
 **Insight:** Most passengers are aged 20–40 years.
 Very few children or elderly; distribution slightly right-skewed.
 
 ### 4.Age vs Fare (Colored by Class)
-![scatterplot of Age vs Fare (Colored by Class)](images/Age vs Fare (Colored by Class).png)
+![scatterplot of Age vs Fare (Colored by Class)](images/Age_vs_Fare_(Colored_by_Class).png)
 
 
 **Insight:** 1st class paid higher fares; 3rd class fares mostly low.
 Fare slightly increases with age for higher classes.
 
 ### 5.Age vs Passenger Class 
-![Swarm Plot of Age vs Passenger Class](images/Age vs Passenger Class (Swarm Plot).png)
+![Swarm Plot of Age vs Passenger Class](images/Age_vs_Passenger_Class_(Swarm_Plot).png)
 
 
 **Insight:** 1st class passengers mostly older; 3rd class younger.
 Age-class segmentation is clear; outliers visible in 1st class.
 
 ### 6. Average Fare by Passenger Class
-![barplot of Average Fare by Passenger Class](images/Average Fare by Passenger Class.png)
+![barplot of Average Fare by Passenger Class](images/Average_Fare_by_Passenger_Class.png)
 
 
 **Insight:** 1st class fare is highest, 2nd moderate, 3rd lowest.
 Shows clear socio-economic ticket price hierarchy.
 
 ### 7. Correlation Heatmap
-![heatmap of Correlation Heatmap](images/Correlation Heatmap.png)
+![heatmap of Correlation Heatmap](images/Correlation_Heatmap.png)
 
 
 **Insight:** Age has weak correlation with Fare and Class.
-SibSp and Parch moderately correlated; Fare and Pclass negatively correlated.
+SibSp and Parch moderately correlated;Fare_and_Pclass_negatively_correlated.
 
 ### 8.Fare Distribution by Class 
-![stripplot of Fare Distribution by Class ](images/Fare Distribution by Class (Strip Plot).png)
+![stripplot of Fare Distribution by Class ](images/Fare_Distribution_by_Class_(Strip_Plot).png)
 
 
 **Insight:**1st class fares spread widely; 3rd class mostly low.
 Some 3rd class passengers paid unusually high fares.
 
 ### 9. Fare Distribution by Class 
-![boxplot of Fare Distribution by Class (Histogram/Box Plot)](images/Fare Distribution by Class.png)
+![boxplot of Fare Distribution by Class (Histogram/Box Plot)](images/Fare_Distribution_by_Class.png)
 
 
 **Insight:**Median fare rises with class: 1st > 2nd > 3rd.
 1st class has extreme high-fare outliers; 3rd class mostly below 20 units.
 
 ### 10.Gender Distribution
-![countplot of Gender Distribution](images/Gender Distribution.png)
+![countplot of Gender Distribution](images/Gender_Distribution.png)
 
 
 **Insight:** More male passengers than female; ratio ~2:1.
 Shows male dominance in Titanic demographics.
 
 ### 11. Pairwise Relationships (Pair Plot)
-![pairplot of Pairwise Relationships](images/Pairwise Relationships.png)
+![pairplot of Pairwise Relationships](images/Pairwise_Relationships.png)
 
 
 **Insight:** Fare vs Class and Age vs Fare show class clustering.
